@@ -1,0 +1,1 @@
+{"text":"<b>CPU</b> 42%","alt":"high","tooltip":"Load & \x26 stuff","class":["warn","x"],"percentage":42}

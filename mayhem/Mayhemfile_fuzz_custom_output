@@ -1,0 +1,9 @@
+project: savantenvs/Waybar
+target: fuzz_custom_output
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_custom_output/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_custom_output
+    libfuzzer: true
+    timeout: 5

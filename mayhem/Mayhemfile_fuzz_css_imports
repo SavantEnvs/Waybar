@@ -1,0 +1,9 @@
+project: savantenvs/Waybar
+target: fuzz_css_imports
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_css_imports/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_css_imports
+    libfuzzer: true
+    timeout: 5

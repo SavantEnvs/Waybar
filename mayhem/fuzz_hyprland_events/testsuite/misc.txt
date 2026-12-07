@@ -1,0 +1,5 @@
+activespecial>>special:scratch,DP-1
+renameworkspace>>3,special:special:123
+moveworkspacev2>>4,name:mail,HDMI-A-1
+submap>>resize
+activelayout>>kb,English (US)

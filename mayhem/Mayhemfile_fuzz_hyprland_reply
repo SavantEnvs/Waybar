@@ -1,0 +1,9 @@
+project: savantenvs/Waybar
+target: fuzz_hyprland_reply
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_hyprland_reply/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_hyprland_reply
+    libfuzzer: true
+    timeout: 5

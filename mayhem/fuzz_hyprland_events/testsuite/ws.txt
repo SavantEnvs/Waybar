@@ -1,0 +1,4 @@
+workspace>>2
+workspacev2>>2,2
+createworkspacev2>>5,name:web
+focusedmon>>DP-1,3

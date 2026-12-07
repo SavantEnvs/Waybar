@@ -1,0 +1,9 @@
+project: savantenvs/Waybar
+target: fuzz_niri_ipc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_niri_ipc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_niri_ipc
+    libfuzzer: true
+    timeout: 5

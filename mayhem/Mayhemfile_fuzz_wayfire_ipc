@@ -1,0 +1,9 @@
+project: savantenvs/Waybar
+target: fuzz_wayfire_ipc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wayfire_ipc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_wayfire_ipc
+    libfuzzer: true
+    timeout: 5

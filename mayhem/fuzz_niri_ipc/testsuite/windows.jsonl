@@ -1,0 +1,6 @@
+{"WindowsChanged":{"windows":[{"id":5,"title":"foot ~","app_id":"foot","workspace_id":1,"is_focused":true,"layout":{"pos_in_scrolling_layout":[1,1]}}]}}
+{"WindowOpenedOrChanged":{"window":{"id":6,"title":"Waybar wiki","app_id":"foot","workspace_id":1,"is_focused":true,"layout":{"pos_in_scrolling_layout":[1,1]}}}}
+{"WindowFocusChanged":{"id":6}}
+{"WindowLayoutsChanged":{"changes":[[5,{"pos_in_scrolling_layout":[2,1]}]]}}
+{"WindowClosed":{"id":5}}
+{"WindowFocusChanged":{"id":null}}

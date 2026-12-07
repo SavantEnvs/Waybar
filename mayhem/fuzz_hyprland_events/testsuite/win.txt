@@ -1,0 +1,4 @@
+openwindow>>80e62df0,2,kitty,Kitty Terminal
+activewindowv2>>80e62df0
+windowtitlev2>>80e62df0,vim foo.c
+closewindow>>80e62df0
